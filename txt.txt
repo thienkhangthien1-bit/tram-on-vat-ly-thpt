@@ -17,22 +17,27 @@
         .bg-physics span:nth-child(5) { top: 55%; left: 48%; animation-delay: 3s; }
         @keyframes floatPhysics { 0%, 100% { transform: translateY(0) rotate(0deg); } 50% { transform: translateY(-22px) rotate(12deg); } }
         @keyframes fadeUp { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
-        header { background: rgba(255, 255, 255, 0.88); backdrop-filter: blur(10px); box-shadow: 0 4px 20px rgba(79, 70, 229, 0.08); position: sticky; top: 0; z-index: 100; padding: 0.9rem 1rem; border-bottom: 1px solid rgba(255,255,255,0.6); }
-        .header-container { max-width: 1100px; margin: 0 auto; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
-        .header-title { cursor: pointer; }
-        .header-title h1 { font-size: 1.4rem; background: linear-gradient(90deg, #4f46e5, #0284c7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; }
-        .header-title p { font-size: 0.85rem; color: var(--gray-600); }
-        .header-buttons { display: flex; flex-wrap: wrap; gap: 0.5rem; align-items: center; }
+        header { background: rgba(255, 255, 255, 0.92); backdrop-filter: blur(10px); box-shadow: 0 3px 14px rgba(79, 70, 229, 0.08); position: sticky; top: 0; z-index: 100; padding: 0.55rem 0.85rem; border-bottom: 1px solid rgba(255,255,255,0.6); }
+        .header-container { max-width: 1100px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; gap: 0.5rem; }
+        .header-title { cursor: pointer; display: flex; align-items: center; gap: 0.55rem; min-width: 0; }
+        .header-logo { font-size: 1.65rem; line-height: 1; flex-shrink: 0; }
+        .header-title h1 { font-size: 1.05rem; line-height: 1.2; background: linear-gradient(90deg, #4f46e5, #0284c7); -webkit-background-clip: text; -webkit-text-fill-color: transparent; font-weight: 800; letter-spacing: -0.2px; }
+        .header-title p { font-size: 0.78rem; line-height: 1.2; color: #3b82f6; font-weight: 700; margin-top: 2px; }
+        .header-buttons { display: flex; gap: 0.45rem; align-items: center; flex-shrink: 0; }
+        .icon-btn { width: 38px; height: 38px; padding: 0; border-radius: 11px; display: inline-flex; align-items: center; justify-content: center; font-size: 1.15rem; background: var(--white); border: 1.5px solid var(--gray-200); box-shadow: 0 2px 6px rgba(0,0,0,0.04); }
+        .icon-btn:hover { border-color: var(--primary); background: #eef2ff; transform: translateY(-1px); }
+        .btn-account-pill { height: 38px; padding: 0 0.75rem; border-radius: 11px; font-size: 0.82rem; background: linear-gradient(135deg, #0ea5e9, #0284c7); color: var(--white); display: inline-flex; align-items: center; gap: 0.3rem; max-width: 125px; }
+        .btn-account-pill span { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
         button { cursor: pointer; border: none; border-radius: 10px; padding: 0.55rem 1rem; font-weight: 600; transition: all 0.25s ease; font-size: 0.9rem; }
         .btn-outline { background: var(--white); border: 1px solid var(--gray-200); color: var(--gray-800); }
         .btn-outline:hover { border-color: var(--primary); color: var(--primary); background: #eef2ff; }
         .btn-primary { background: linear-gradient(135deg, #4f46e5, #3b82f6); color: var(--white); }
         .btn-success { background: linear-gradient(135deg, #10b981, #059669); color: var(--white); }
-        .btn-account { background: linear-gradient(135deg, #0ea5e9, #0284c7); color: var(--white); }
-        .container { max-width: 1100px; margin: 0 auto; padding: 1.5rem 1.25rem; position: relative; z-index: 1; }
-        .nav-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; background: rgba(255,255,255,0.88); padding: 0.75rem 1.1rem; border-radius: 14px; margin-bottom: 1.5rem; border: 1px solid var(--gray-200); }
-        .breadcrumb { font-size: 0.92rem; font-weight: 600; color: var(--gray-600); display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
+        .container { max-width: 1100px; margin: 0 auto; padding: 1.1rem 1rem; position: relative; z-index: 1; }
+        .nav-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; background: rgba(255,255,255,0.88); padding: 0.65rem 1rem; border-radius: 14px; margin-bottom: 1.25rem; border: 1px solid var(--gray-200); }
+        .breadcrumb { font-size: 0.9rem; font-weight: 600; color: var(--gray-600); display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; }
         .breadcrumb span.active { color: var(--primary); font-weight: 700; }
+
         .step-wrapper { animation: fadeUp 0.35s ease; }
         .step-heading { text-align: center; margin-bottom: 1.6rem; }
         .step-heading h2 { font-size: 1.45rem; color: var(--gray-800); margin-bottom: 0.3rem; }
@@ -63,7 +68,7 @@
         .card-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 0.55rem; }
         .card-actions button { padding: 0.5rem; font-size: 0.84rem; }
         .tag { display: inline-block; padding: 0.2rem 0.65rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; margin-bottom: 0.45rem; background: #eef2ff; color: #334155; }
-        .exam-topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; background: rgba(255,255,255,0.95); padding: 1rem; border-radius: 14px; margin-bottom: 1.25rem; box-shadow: 0 4px 15px rgba(0,0,0,0.06); position: sticky; top: 72px; z-index: 90; }
+        .exam-topbar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 1rem; background: rgba(255,255,255,0.95); padding: 0.65rem 0.85rem; border-radius: 14px; margin-bottom: 1.25rem; box-shadow: 0 4px 15px rgba(0,0,0,0.06); position: sticky; top: 56px; z-index: 90; }
         .timer-box { font-size: 1.05rem; font-weight: 700; color: var(--danger); background: var(--danger-light); padding: 0.4rem 0.9rem; border-radius: 10px; }
         .mode-badge { font-size: 0.85rem; font-weight: 600; padding: 0.4rem 0.85rem; border-radius: 10px; background: var(--warning-light); color: #b45309; }
         .section-header { background: linear-gradient(90deg, #4f46e5, #3b82f6); color: var(--white); padding: 0.8rem 1.1rem; border-radius: 10px; font-weight: 700; margin: 1.5rem 0 1rem 0; }
@@ -103,16 +108,20 @@
     <header>
         <div class="header-container">
             <div class="header-title" onclick="goStep(1)">
-                <h1>TRẠM ÔN VẬT LÝ THPT (10 - 11 - 12)</h1>
-                <p>Chương trình GDPT 2018 · Luyện đề & Thi thử đồng bộ tài khoản</p>
+                <div class="header-logo">⚛️</div>
+                <div>
+                    <h1>TRẠM ÔN VẬT LÝ</h1>
+                    <p>THPT (10 - 11 - 12)</p>
+                </div>
             </div>
             <div class="header-buttons">
-                <button class="btn-outline" onclick="openModal()">📐 Hằng số Vật lý</button>
-                <button class="btn-primary" onclick="openLeaderboard()">🏆 Bảng xếp hạng</button>
-                <button class="btn-account" onclick="openAccountModal()">👤 <span id="headerAccLabel">Tài khoản</span></button>
+                <button class="icon-btn" onclick="openModal()" title="Hằng số Vật lý">📐</button>
+                <button class="icon-btn" onclick="openLeaderboard()" title="Bảng xếp hạng">🏆</button>
+                <button class="btn-account-pill" id="headerAccBtn" onclick="openAccountModal()" title="Tài khoản">👤 <span id="headerAccLabel">Tài khoản</span></button>
             </div>
         </div>
     </header>
+
     <div class="container">
         <div class="nav-bar" id="navBar">
             <div class="breadcrumb" id="breadcrumb"></div>
@@ -2670,6 +2679,103 @@ const examData = [
         { q: "Một lượng khí lí tưởng có trạng thái 1 (p<sub>1</sub> = 1 atm, V<sub>1</sub> = 8 lít, T<sub>1</sub> = 300 K) chuyển sang trạng thái 2 (p<sub>2</sub> = 2 atm, V<sub>2</sub> = 4 lít). Tính nhiệt độ T<sub>2</sub> theo đơn vị K.", c: "300", e: "T₂ = (p₂·V₂·T₁) / (p₁·V₁) = (2·4·300) / (1·8) = 300 K." },
         { q: "Cho 3 mol khí lí tưởng ở nhiệt độ 300 K (R = 8,31 J/mol·K). Tính tích p·V theo đơn vị J.", c: "7479", e: "p·V = 3 · 8,31 · 300 = 7479 J." }
     ]
+},
+{
+    id: "11-ck1-4",
+    grade: "11",
+    term: "ck1",
+    name: "Khối 11 - Đề Số 4 Cuối Kì 1 (Sóng + Điều Hòa)",
+    duration: 45,
+    mcq: [
+        { q: "Một vật dao động điều hòa theo phương trình x = 6cos(5πt − π/4) (cm). Pha ban đầu của dao động là:", o: ["5πt − π/4.", "5π.", "−π/4.", "π/4."], c: 2, e: "Trong phương trình x = Acos(ωt + φ), pha ban đầu là φ = −π/4." },
+        { q: "Sắp xếp các bức xạ sau theo thứ tự tần số tăng dần: tia hồng ngoại (1), tia X (2), ánh sáng tím (3), tia tử ngoại (4).", o: ["(1), (3), (4), (2).", "(2), (4), (3), (1).", "(1), (4), (3), (2).", "(3), (1), (4), (2)."], c: 0, e: "Bước sóng giảm dần (tần số tăng dần): hồng ngoại (1) → ánh sáng tím (3) → tử ngoại (4) → tia X (2)." },
+        { q: "Trong dao động điều hòa của một chất điểm, vectơ gia tốc của vật luôn có đặc điểm nào sau đây?", o: ["Luôn hướng cùng chiều với chiều chuyển động của vật.", "Luôn hướng về vị trí cân bằng và có độ lớn tỉ lệ với li độ.", "Luôn hướng ra xa vị trí cân bằng khi vật đang tăng tốc.", "Có độ lớn cực đại khi vật đi qua vị trí cân bằng."], c: 1, e: "Gia tốc a = −ω²x luôn hướng về vị trí cân bằng và có độ lớn tỉ lệ thuận với li độ." },
+        { q: "Một người xách một xô nước đi trên đường, mỗi bước đi dài 50 cm. Chu kì dao động riêng của nước trong xô là 1 s. Hiện tượng cộng hưởng (nước sóng sánh mạnh nhất) xảy ra khi người đó đi với tốc độ:", o: ["0,25 m/s.", "0,5 m/s.", "1,0 m/s.", "2,0 m/s."], c: 1, e: "Cộng hưởng xảy ra khi T_bước = T_0 = 1 s ⇒ v = s / T = 0,5 / 1 = 0,5 m/s." },
+        { q: "Một nguồn sóng O dao động với phương trình u<sub>O</sub> = 4cos(10πt − π/2) (mm). Chu kì của sóng do nguồn này phát ra bằng:", o: ["0,2 s.", "0,5 s.", "5 s.", "0,1 s."], c: 0, e: "ω = 10π rad/s ⇒ T = 2π / (10π) = 0,2 s." },
+        { q: "Một con lắc đơn chiều dài ℓ dao động điều hòa với biên độ góc nhỏ tại nơi có gia tốc trọng trường g. Nếu đồng thời giảm chiều dài dây treo đi 4 lần và tăng khối lượng vật nặng lên 2 lần thì chu kì dao động của con lắc sẽ:", o: ["giảm 2 lần.", "tăng 2 lần.", "không thay đổi.", "giảm 4 lần."], c: 0, e: "T = 2π√(ℓ/g) không phụ thuộc khối lượng m và tỉ lệ thuận với √ℓ nên ℓ giảm 4 lần thì T giảm √4 = 2 lần." },
+        { q: "Khi nói về dao động tắt dần, đại lượng nào sau đây không giảm liên tục theo thời gian?", o: ["Biên độ.", "Cơ năng.", "Tần số (hoặc chu kì).", "Thế năng cực đại."], c: 2, e: "Trong dao động tắt dần, biên độ và cơ năng giảm dần còn tần số (chu kì) coi như không đổi." },
+        { q: "Một chất điểm dao động điều hòa với biên độ 8 cm. Biết tốc độ cực đại của chất điểm là 32π cm/s. Độ lớn gia tốc cực đại của chất điểm là (lấy π² ≈ 10):", o: ["12,8 m/s².", "1,28 m/s².", "6,4 m/s².", "25,6 m/s²."], c: 0, e: "ω = v_max / A = 32π / 8 = 4π rad/s ⇒ a_max = ω²A = 16π²·0,08 = 16·10·0,08 = 12,8 m/s²." },
+        { q: "Bước sóng là:", o: ["khoảng cách giữa hai điểm gần nhau nhất trên cùng một phương truyền sóng dao động ngược pha nhau.", "quãng đường sóng truyền được trong một chu kì.", "khoảng cách giữa hai điểm bất kì trên cùng một phương truyền sóng dao động cùng pha.", "quãng đường sóng truyền được trong một giây."], c: 1, e: "Bước sóng λ là quãng đường sóng truyền đi được trong một chu kì." },
+        { q: "Một vật dao động điều hòa với chu kì T = 0,8 s. Khoảng thời gian ngắn nhất giữa hai lần liên tiếp động năng của vật bằng thế năng là:", o: ["0,4 s.", "0,2 s.", "0,1 s.", "0,8 s."], c: 1, e: "Khoảng thời gian ngắn nhất giữa hai lần liên tiếp W_đ = W_t là T/4 = 0,8 / 4 = 0,2 s." },
+        { q: "Một bức xạ điện từ trong chân không có tần số f = 6·10<sup>14</sup> Hz. Bước sóng của bức xạ này là:", o: ["500 nm.", "600 nm.", "450 nm.", "550 nm."], c: 0, e: "λ = c / f = (3·10⁸) / (6·10¹⁴) = 0,5·10⁻⁶ m = 500 nm." },
+        { q: "Trong thí nghiệm giao thoa ánh sáng Y-âng, vân sáng bậc 2 nằm tại vị trí có hiệu đường đi từ hai khe đến màn bằng:", o: ["2λ.", "1,5λ.", "λ.", "2,5λ."], c: 0, e: "Vân sáng bậc k có hiệu đường đi d₂ − d₁ = kλ; với k = 2 thì hiệu đường đi bằng 2λ." }
+    ],
+    tf: [
+        {
+            q: "Một người đứng ở bờ biển thấy khoảng cách giữa 3 ngọn sóng liên tiếp là 16 m. Người đó bấm đồng hồ thấy có 15 ngọn sóng đi qua trước mặt mình trong thời gian 42 s.",
+            items: [
+                { t: "a) Bước sóng của sóng biển này là 8 m.", c: true },
+                { t: "b) Chu kì dao động của sóng biển là 2,8 s.", c: false },
+                { t: "c) Tốc độ truyền sóng trên mặt biển xấp xỉ 2,67 m/s.", c: true },
+                { t: "d) Khi truyền từ nước sâu vào nước cạn, nếu tốc độ truyền sóng giảm thì tần số của sóng vẫn không đổi.", c: true }
+            ],
+            e: "a) Đúng: 3 ngọn sóng liên tiếp có 2 bước sóng ⇒ 2λ = 16 ⇒ λ = 8 m. b) Sai: 15 ngọn sóng có 14 chu kì ⇒ T = 42 / 14 = 3 s. c) Đúng: v = λ / T = 8 / 3 ≈ 2,67 m/s. d) Đúng: tần số sóng không đổi khi truyền qua các môi trường."
+        },
+        {
+            q: "Một con lắc đơn có chiều dài ℓ = 1,6 m dao động điều hòa tại nơi có gia tốc trọng trường g = 10 m/s² (lấy π² ≈ 10).",
+            items: [
+                { t: "a) Chu kì dao động của con lắc là 0,8π s (xấp xỉ 2,51 s).", c: true },
+                { t: "b) Nếu mang con lắc này lên mặt trăng (nơi có gia tốc trọng trường nhỏ hơn g ở Trái Đất) thì chu kì dao động của con lắc sẽ giảm đi.", c: false },
+                { t: "c) Tần số góc của con lắc là 2,5 rad/s.", c: true },
+                { t: "d) Để chu kì dao động của con lắc giảm đi một nửa so với ban đầu (tại cùng một nơi), ta cần cắt bớt dây treo một đoạn bằng 1,2 m.", c: true }
+            ],
+            e: "a) Đúng: T = 2π√(1,6/10) = 2π·0,4 = 0,8π ≈ 2,51 s. b) Sai: g giảm thì T = 2π√(ℓ/g) tăng lên. c) Đúng: ω = √(10/1,6) = 2,5 rad/s. d) Đúng: T giảm 2 lần ⇒ ℓ giảm 4 lần còn 0,4 m ⇒ cắt bớt 1,6 − 0,4 = 1,2 m."
+        }
+    ],
+    short: [
+        { q: "Một con lắc lò xo gồm vật nhỏ khối lượng 400 g và lò xo có độ cứng 100 N/m dao động điều hòa với biên độ 8 cm. Tốc độ của vật khi đi qua vị trí có thế năng bằng 3 lần động năng là bao nhiêu m/s? (Kết quả làm tròn đến chữ số phần trăm).", c: "0,63", e: "ω = √(100/0,4) = √250 rad/s. W_t = 3W_đ ⇒ W = 4W_đ ⇒ v = v_max / 2 = (0,08·√250)/2 ≈ 0,63 m/s." },
+        { q: "Một vật dao động điều hòa với tần số f = 2 Hz và biên độ 5 cm. Khi vật ở vị trí có li độ x = 3 cm, tốc độ của vật bằng bao nhiêu cm/s? (Lấy π ≈ 3,14, kết quả làm tròn đến chữ số phần mười).", c: "50,2", e: "ω = 2πf = 4π rad/s ⇒ v = ω√(A² − x²) = 4·3,14·√(5² − 3²) = 16·3,14 = 50,24 ≈ 50,2 cm/s." },
+        { q: "Một sợi dây đàn hồi dài 105 cm, có một đầu A cố định, một đầu B tự do. Trên dây đang có sóng dừng với tần số 150 Hz, tốc độ truyền sóng trên dây là 30 m/s. Tính tổng số nút sóng (kể cả đầu cố định A) quan sát được trên dây.", c: "11", e: "λ = v / f = 30 / 150 = 0,2 m = 20 cm. Một đầu cố định, một đầu tự do: ℓ = (k + 0,5)λ ⇒ 105 = (k + 0,5)·20 ⇒ k = 5. Tổng số nút = 2k + 1 = 11 nút (hoặc k + 1 = 6 nút tùy quy ước bó nguyên; theo công thức ℓ = (2n+1)λ/4 với 2n+1 = 21 ⇒ n = 10 bó ⇒ có 11 nút)." },
+        { q: "Một người quan sát sóng trên mặt hồ thấy trong 18 s có 10 ngọn sóng đi qua trước mặt mình. Biết khoảng cách giữa 2 ngọn sóng liên tiếp là 1,2 m. Tốc độ truyền sóng trên mặt hồ là bao nhiêu m/s? (Kết quả làm tròn đến chữ số phần mười).", c: "0,6", e: "λ = 1,2 m; 10 ngọn sóng có 9 chu kì ⇒ T = 18 / 9 = 2 s ⇒ v = λ / T = 1,2 / 2 = 0,6 m/s. [Tự luận Câu 1: v = 24 m/s | Câu 2: λ = 0,6 μm; f = 5·10¹⁴ Hz; T = 2·10⁻¹⁵ s]." }
+    ]
+},
+{
+    id: "11-ck1-5",
+    grade: "11",
+    term: "ck1",
+    name: "Khối 11 - Đề Số 5 Cuối Kì 1 (Sóng + Điều Hòa)",
+    duration: 45,
+    mcq: [
+        { q: "Một chất điểm dao động điều hòa với phương trình x = Acos(ωt + φ), trong đó A, ω là các hằng số dương. Pha của dao động ở thời điểm t là:", o: ["ωt + φ.", "ω.", "φ.", "ωt."], c: 0, e: "Pha của dao động ở thời điểm t là đại lượng (ωt + φ)." },
+        { q: "Tia Rơn-ghen có bước sóng:", o: ["nhỏ hơn bước sóng của tia gamma.", "lớn hơn bước sóng của ánh sáng nhìn thấy.", "lớn hơn bước sóng của tia tử ngoại.", "nhỏ hơn bước sóng của tia tử ngoại."], c: 3, e: "Thứ tự bước sóng tăng dần: tia gamma < tia Rơn-ghen (tia X) < tia tử ngoại < ánh sáng nhìn thấy." },
+        { q: "Trong dao động điều hòa:", o: ["vận tốc và li độ luôn cùng dấu.", "gia tốc và li độ luôn trái dấu.", "gia tốc và li độ luôn cùng dấu.", "vận tốc và gia tốc luôn trái dấu."], c: 1, e: "Vì a = −ω²x nên gia tốc và li độ luôn trái dấu nhau (khi x ≠ 0)." },
+        { q: "Khi xảy ra hiện tượng cộng hưởng cơ thì vật tiếp tục dao động:", o: ["với tần số nhỏ hơn tần số dao động riêng.", "với tần số lớn hơn tần số dao động riêng.", "với tần số bằng tần số dao động riêng.", "mà không chịu ngoại lực tác dụng."], c: 2, e: "Khi cộng hưởng, vật dao động cưỡng bức với tần số bằng tần số dao động riêng của hệ." },
+        { q: "Một nguồn sóng O dao động với phương trình u<sub>O</sub> = 2cos(40πt + π/3) (mm). Tần số của sóng do nguồn này tạo ra bằng:", o: ["50 Hz.", "30 Hz.", "20 Hz.", "40 Hz."], c: 2, e: "ω = 40π rad/s ⇒ f = ω / (2π) = 40π / (2π) = 20 Hz." },
+        { q: "Một con lắc đơn chiều dài ℓ dao động điều hòa tại nơi có gia tốc trọng trường g với biên độ góc nhỏ. Tần số của dao động là:", o: ["f = (1/2π)√(ℓ/g).", "f = 2π√(ℓ/g).", "f = (1/2π)√(g/ℓ).", "f = 2π√(g/ℓ)."], c: 2, e: "Tần số dao động điều hòa của con lắc đơn: f = (1/2π)√(g/ℓ)." },
+        { q: "Một vật dao động tắt dần có các đại lượng giảm liên tục theo thời gian là:", o: ["A và a.", "x và v.", "A và W.", "A và v."], c: 2, e: "Trong dao động tắt dần, biên độ A và cơ năng W giảm liên tục theo thời gian." },
+        { q: "Một chất điểm dao động điều hòa với tần số 4 Hz và biên độ dao động 10 cm. Độ lớn gia tốc cực đại là (lấy π ≈ 3,14):", o: ["63,1 m/s².", "2,513 m/s².", "6,31 m/s².", "25,23 m/s²."], c: 0, e: "ω = 2πf = 8π rad/s ⇒ a_max = ω²A = (8·3,14)² · 0,1 ≈ 63,1 m/s² (đề gốc gõ nhầm giá trị ωA = 2,513 m/s ở đáp án B)." },
+        { q: "Động năng và thế năng của một vật dao động điều hòa biến thiên tuần hoàn với tần số f' bằng:", o: ["2 lần tần số dao động f của vật.", "4 lần tần số dao động f của vật.", "Bằng tần số dao động f của vật.", "Một nửa tần số dao động f của vật."], c: 0, e: "Động năng và thế năng biến thiên tuần hoàn với tần số góc 2ω, tức tần số f' = 2f." },
+        { q: "Một ánh sáng có bước sóng 380 nm thì tần số là:", o: ["7,89 Hz.", "7,89·10<sup>12</sup> Hz.", "7,89·10<sup>13</sup> Hz.", "7,89·10<sup>14</sup> Hz."], c: 3, e: "f = c / λ = (3·10⁸) / (380·10⁻⁹) ≈ 7,89·10¹⁴ Hz." },
+        { q: "Ứng dụng của hiện tượng giao thoa ánh sáng để đo:", o: ["tần số ánh sáng.", "bước sóng ánh sáng.", "chiết suất môi trường.", "tốc độ ánh sáng."], c: 1, e: "Thí nghiệm giao thoa ánh sáng Y-âng dùng để đo bước sóng ánh sáng λ = ai / D." }
+    ],
+    tf: [
+        {
+            q: "Một người ngồi ở bờ biển quan sát thấy khoảng cách giữa hai ngọn sóng liên tiếp bằng 10 m. Ngoài ra người đó đếm được 20 ngọn sóng đi qua trước mặt trong 76 s.",
+            items: [
+                { t: "a) Bước sóng là quãng đường sóng truyền trong 1 chu kì.", c: true },
+                { t: "b) Tần số của sóng này là 0,5 Hz.", c: false },
+                { t: "c) Tốc độ truyền sóng 2,5 m/s.", c: true },
+                { t: "d) Chu kì dao động của sóng biển là 4 giây.", c: true }
+            ],
+            e: "a) Đúng. b) Sai: 20 ngọn sóng có 19 chu kì ⇒ T = 76 / 19 = 4 s ⇒ f = 1/4 = 0,25 Hz. c) Đúng: v = λ / T = 10 / 4 = 2,5 m/s. d) Đúng: T = 4 s."
+        },
+        {
+            q: "Một con lắc đơn có chiều dài l = 2,5 m, dao động điều hòa tại nơi có g = 10 m/s² (π² ≈ 10).",
+            items: [
+                { t: "a) Nếu tăng chiều dài dây treo lên 4 lần thì chu kì tăng 2 lần.", c: true },
+                { t: "b) Chu kì dao động của con lắc là π s (≈ 3,14 s).", c: true },
+                { t: "c) Tần số dao động của con lắc là π Hz.", c: false },
+                { t: "d) Chu kì của con lắc đơn không phụ thuộc vào khối lượng vật nặng.", c: true }
+            ],
+            e: "a) Đúng: T tỉ lệ √l. b) Đúng: T = 2π√(2,5/10) = 2π·0,5 = π s. c) Sai: f = 1 / T = 1 / π ≈ 0,318 Hz. d) Đúng."
+        }
+    ],
+    short: [
+        { q: "Một con lắc lò xo gồm vật nặng khối lượng 200 g và lò xo có độ cứng 20 N/m đang dao động điều hòa với biên độ 6 cm. Tốc độ của vật khi đi qua vị trí có động năng bằng 1/3 lần thế năng là bao nhiêu m/s? (Kết quả làm tròn đến chữ số phần mười).", c: "0,3", e: "ω = √(20/0,2) = 10 rad/s. W_đ = W_t / 3 ⇒ W = 4W_đ ⇒ v = v_max / 2 = (10 · 0,06) / 2 = 0,3 m/s." },
+        { q: "Một vật dao động điều hòa có chu kì 2 s, biên độ 10 cm. Khi vật cách vị trí cân bằng 5 cm, tốc độ của nó bằng bao nhiêu cm/s? (Kết quả làm tròn đến chữ số phần mười).", c: "27,2", e: "ω = 2π / 2 = π rad/s ⇒ v = π√(10² − 5²) = 5√3·π ≈ 27,2 cm/s." },
+        { q: "Một sợi dây đàn hồi dài 85 cm, có đầu A cố định, đầu B tự do dao động với tần số 125 Hz, vận tốc truyền sóng trên dây là 25 m/s. Số bụng sóng trên dây là bao nhiêu?", c: "9", e: "λ = v / f = 25 / 125 = 0,2 m = 20 cm. Đầu cố định, đầu tự do: ℓ = (2k + 1)λ/4 ⇒ 85 = (2k + 1)·5 ⇒ 2k + 1 = 17 ⇒ k = 8. Số bụng sóng = k + 1 = 9 bụng." },
+        { q: "Trong khoảng thời gian 24 s một người quan sát thấy có 9 ngọn sóng đi qua trước mặt mình. Tốc độ truyền sóng là 1,5 m/s. Khoảng cách giữa hai ngọn sóng gần nhất có giá trị là bao nhiêu m? (Kết quả làm tròn đến chữ số phần mười).", c: "4,5", e: "9 ngọn sóng có 8 chu kì ⇒ T = 24 / 8 = 3 s ⇒ λ = v·T = 1,5 · 3 = 4,5 m. [Tự luận: Câu 1: v = 50 m/s | Câu 2: λ = 0,6 μm; T = 2·10⁻¹⁵ s; f = 5·10¹⁴ Hz | Câu 3: Từ đồ thị T/2 = 0,5 s ⇒ T = 1 s ⇒ f = 1 Hz]." }
+    ]
 }
  
 ];
@@ -2691,6 +2797,7 @@ const examData = [
 
         function goStep(s) {
             navState.step = s;
+            document.getElementById('headerAccBtn').style.display = (s === 1) ? 'inline-flex' : 'none';
             document.getElementById('examPage').style.display = 'none';
             document.getElementById('navBar').style.display = 'flex';
             for (let i = 1; i <= 5; i++) {
@@ -2803,6 +2910,7 @@ const examData = [
             clearInterval(timerInterval);
             for (let i = 1; i <= 5; i++) document.getElementById('step' + i).style.display = 'none';
             document.getElementById('navBar').style.display = 'none';
+            document.getElementById('headerAccBtn').style.display = 'none';
             document.getElementById('examPage').style.display = 'block';
             document.getElementById('scoreCardContainer').innerHTML = '';
 
